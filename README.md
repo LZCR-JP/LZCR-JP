@@ -1,4 +1,7 @@
-## Hi there 👋
+### Hi, I'm Lance 👋
+Full-stack developer in Tokyo · Ruby on Rails · LLM integration
+🍣 [Swipe & Bite](https://www.swipeandbite.site) · 💪 [OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/) · [LinkedIn](https://www.linkedin.com/in/lance-zyrille-roraldo-43782126a/)
+
 
 <!--
 **LZCR-JP/LZCR-JP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
