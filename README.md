@@ -13,7 +13,7 @@ Full-stack developer in Tokyo · Ruby on Rails · LLM integration
   <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/portfolio-icon.png" width="60" alt="Portfolio icon" align="left">
 </a>
 
-**[Portfolio](https://lance-roraldo.netlify.app)** my projects, background and skills, designed as a Tokyo shopping street.
+**[Portfolio](https://lance-roraldo.netlify.app)** what I've built, how I work, and my path from running a family business to web development.
 <br clear="left">
 
 <a href="https://www.swipeandbite.site">
