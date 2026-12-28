@@ -8,14 +8,14 @@ Full-stack developer in Tokyo · Ruby on Rails · LLM integration
   <img src="https://raw.githubusercontent.com/LZCR-JP/swipe-and-bite/master/public/icon-192.png" width="60" alt="Swipe & Bite icon" align="left">
 </a>
 
-**[Swipe & Bite](https://www.swipeandbite.site)**: a group swipes on food and vibes, and AI picks the restaurant everyone agrees on.
+**[Swipe & Bite](https://www.swipeandbite.site)** a group swipes on food and vibes, and AI picks the restaurant everyone agrees on.
 <br clear="left">
 
 <a href="https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/">
   <img src="https://raw.githubusercontent.com/LZCR-JP/only_gains/master/app/assets/images/logo-mark.png" width="60" alt="OnlyGains logo" align="left">
 </a>
 
-**[OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)**: an AI personal workout coach with distinct coach personalities.
+**[OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)** an AI personal workout coach with distinct coach personalities.
 <br clear="left">
 
 <!--
