@@ -1,6 +1,6 @@
 ### Hi, I'm Lance 👋
 
-Full-stack developer in Tokyo · Ruby on Rails · LLM integration
+Full-stack developer in Tokyo · Ruby on Rails · LLM integration · Open to junior roles
 
 <a href="https://www.linkedin.com/in/lance-roraldo/">
   <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/linkedin-icon.png" width="60" alt="LinkedIn icon" align="left">
@@ -20,14 +20,14 @@ Full-stack developer in Tokyo · Ruby on Rails · LLM integration
   <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/swipe-and-bite-icon.png" width="60" alt="Swipe & Bite icon" align="left">
 </a>
 
-**[Swipe & Bite](https://www.swipeandbite.site)** a group swipes on food and vibes, and AI picks the restaurant everyone agrees on.
+**[Swipe & Bite](https://www.swipeandbite.site)** a group swipes on food and vibes, and AI picks the restaurant everyone agrees on. <br><sub>Rails 8 · PostgreSQL · Hotwire · OpenAI · Google Places API</sub>
 <br clear="left">
 
 <a href="https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/">
   <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/onlygains-icon.png" width="60" alt="OnlyGains logo" align="left">
 </a>
 
-**[OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)** an AI personal workout coach with distinct coach personalities.
+**[OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)** an AI personal workout coach with distinct coach personalities. <br><sub>Rails 8 · PostgreSQL · Hotwire · OpenAI · Three.js</sub>
 <br clear="left">
 
 <!--
