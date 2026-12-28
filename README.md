@@ -2,7 +2,12 @@
 
 Full-stack developer in Tokyo · Ruby on Rails · LLM integration
 
-[Portfolio](https://lance-roraldo.netlify.app) · [LinkedIn](https://www.linkedin.com/in/lance-roraldo/)
+<a href="https://www.linkedin.com/in/lance-roraldo/">
+  <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/linkedin-icon.png" width="60" alt="LinkedIn icon" align="left">
+</a>
+
+**[LinkedIn](https://www.linkedin.com/in/lance-roraldo/)** my work experience and how to reach me.
+<br clear="left">
 
 <a href="https://lance-roraldo.netlify.app">
   <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/portfolio-icon.png" width="60" alt="Portfolio icon" align="left">
@@ -12,14 +17,14 @@ Full-stack developer in Tokyo · Ruby on Rails · LLM integration
 <br clear="left">
 
 <a href="https://www.swipeandbite.site">
-  <img src="https://raw.githubusercontent.com/LZCR-JP/swipe-and-bite/master/public/icon-192.png" width="60" alt="Swipe & Bite icon" align="left">
+  <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/swipe-and-bite-icon.png" width="60" alt="Swipe & Bite icon" align="left">
 </a>
 
 **[Swipe & Bite](https://www.swipeandbite.site)** a group swipes on food and vibes, and AI picks the restaurant everyone agrees on.
 <br clear="left">
 
 <a href="https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/">
-  <img src="https://raw.githubusercontent.com/LZCR-JP/only_gains/master/app/assets/images/logo-mark.png" width="60" alt="OnlyGains logo" align="left">
+  <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/onlygains-icon.png" width="60" alt="OnlyGains logo" align="left">
 </a>
 
 **[OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)** an AI personal workout coach with distinct coach personalities.
