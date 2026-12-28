@@ -27,7 +27,7 @@ Full-stack developer in Tokyo · Ruby on Rails · LLM integration · Open to ful
   <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/onlygains-icon.png" width="60" alt="OnlyGains logo" align="left">
 </a>
 
-**[OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)** an AI personal workout coach with distinct coach personalities. <br><sub>Rails 8 · PostgreSQL · Hotwire · OpenAI · Three.js</sub>
+**[OnlyGains](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)** an AI personal workout coach with distinct coach personalities. <br><sub>Rails 8 · PostgreSQL · Hotwire · OpenAI</sub>
 <br clear="left">
 
 <!--
