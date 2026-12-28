@@ -5,7 +5,7 @@ Full-stack developer in Tokyo · Ruby on Rails · LLM integration
 [Portfolio](https://lance-roraldo.netlify.app) · [LinkedIn](https://www.linkedin.com/in/lance-roraldo/)
 
 <a href="https://lance-roraldo.netlify.app">
-  <img src="images/portfolio-icon.png" width="60" alt="Portfolio icon" align="left">
+  <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/portfolio-icon.png" width="60" alt="Portfolio icon" align="left">
 </a>
 
 **[Portfolio](https://lance-roraldo.netlify.app)** my projects, background and skills, designed as a Tokyo shopping street.
