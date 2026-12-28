@@ -1,6 +1,6 @@
 ### Hi, I'm Lance 👋
 
-Full-stack developer in Tokyo · Ruby on Rails · LLM integration · Open to junior roles
+Full-stack developer in Tokyo · Ruby on Rails · LLM integration · Open to full-stack roles
 
 <a href="https://www.linkedin.com/in/lance-roraldo/">
   <img src="https://raw.githubusercontent.com/LZCR-JP/LZCR-JP/main/images/linkedin-icon.png" width="60" alt="LinkedIn icon" align="left">
